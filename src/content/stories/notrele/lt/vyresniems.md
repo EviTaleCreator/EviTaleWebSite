@@ -62,22 +62,10 @@ Mergaitė užsidėjo vainikėlį ir nubėgo per pievą namo. Notrelė iškėlė 
 
 ## Pokalbiui
 
-### Apie ką ši pasaka
+Kartais taip norim priklausyti stipriesiems, kad išduodam save ir skaudinam kitus. Iš pradžių tik nutylim, paskui pritariam, o vieną dieną nebeužstojam ar net puolam tą, kuris mums buvo brangus. Baisiausia net ne pati išdavystė. Baisiausia, kaip lengvai mums išsprūsta „ne mano reikalas“.
 
-Notrelė gimsta su kauke: jos lapai panašūs į dilgėlės. Iš pradžių tai tik apsauga, ir ji nieko blogo nedaro, tiesiog nepasako tiesos. Bet noras priklausyti stipriesiems pamažu ją keičia. Ji pradeda kalbėti kaip dilgėlės, juoktis iš silpnesnių, slėpti tai, kas joje švelniausia. Lūžis ateina tada, kai dėl vietos tarp „savų“ ji išduoda draugę, o paskui pameluoja jų balsu. Toliausiai ją nuveda ne melas, o pamiršimas: ji taip ilgai slėpė žiedus, kad pati nebeprisimena, kokia yra.
+### Klausimai sau
 
-Temos: noras priklausyti grupei, apsimetinėjimas, draugo išdavystė dėl naudos, melas, savęs praradimas.
-
-### Kaip kalbėtis
-
-Notrelės kaukė nėra jos sugalvota. Ji tokia gimė, ir kurį laiką tai tiesiog patogu: nieko nemeluoji, tik nepasakai. Bet kaukė veikia į abi puses: saugo nuo kitų ir atskiria nuo savęs. Kuo daugiau notrelė prisitaiko, tuo sunkiau jai prieiti prie to, kas joje švelniausia, kol galiausiai ji net nebeatsimena, kad tai turi.
-
-Svarbiausia vieta yra ne pati išdavystė, o po jos ištarti žodžiai „ne mano reikalas“. Notrelė išsigąsta ne melo, o to, kaip natūraliai jis išėjo jos naujuoju balsu. Taip dažnai ir būna: iš pradžių vaidini, o paskui nepastebi, kad vaidmuo jau kalba už tave.
-
-Pabaiga dviprasmiška. Notrelę pagaliau pamato tokią, kokia ji yra, bet tik tada, kai nuskina. Ar būti pamatytai verta tokios kainos, ar tai paskutinė jos iliuzija, pasaka neatsako.
-
-### Pamąstymui
-
-- Kokioje grupėje ar santykiuose kalbu ne savo balsu?
-- Ką savyje slepiu taip ilgai, kad pats nebeprisimenu, jog tai turiu?
-- Kada paskutinį kartą „patraukiau lapus“, kad išlaikyčiau savo vietą tarp savų?
+- Iš ko juokiausi vien todėl, kad juokėsi visi?
+- Kurias savo savybes slepiu, kad kiti jų nepalaikytų silpnumu?
+- Kada paskutinį kartą pritapau kito sąskaita?
