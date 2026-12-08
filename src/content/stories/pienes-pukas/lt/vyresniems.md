@@ -88,8 +88,6 @@ Iš ten buvo matyti tvoros kampas, o prie jo, tarp žolės, tuščias pienės st
 
 Dvidešimt žingsnių.
 
-![Iš tvoros galo matyti tolimas tvoros kampas su tuščiu pienės stiebu, o už pievos stovi senos liepos](../img/scene-11.jpg)
-
 Pūkė ilgai žiūrėjo į liepas. Jos buvo ten pat, kur buvo, ne arčiau ir ne toliau.
 
 – Tai laikinai, – pasakė ji sau.
@@ -117,8 +115,6 @@ Atskrido bitė, apsuko ratą ir nutūpė jai ant žiedo. Ji ilgai rausėsi, pris
 Popiet atėjo močiutė iš sodybos su krepšeliu. Ji pririnko žiedų tvoros kampe, pririnko prie tvoros galo, nuskynė ir kelis Pūkės. Krepšelyje jie gulėjo vieni šalia kitų, ir Pūkė, žiūrėdama iš paskos, negalėjo atskirti, kurie žiedai jos, o kurie mamos.
 
 Vakare, kai saulė nusileido už tvarto, Pūkė jautė, kaip jos likęs žiedas pats ima vertis, lapeliai po vieną lenkiasi į vidų. Ji nenorėjo. Bet tamsa ir vėsa darė savo, ir ji užsivėrė, ir tik pačioje paskutinėje akimirkoje, pro plyšelį tarp lapelių, pamatė, kad ten, prie stulpo, pienė užsivėrė lygiai tuo pačiu metu.
-
-![Sutemus dvi pienės prie tos pačios pilkos tvoros, toli viena nuo kitos, tuo pačiu metu suskleidžia žiedus](../img/scene-12.jpg)
 
 * * *
 
