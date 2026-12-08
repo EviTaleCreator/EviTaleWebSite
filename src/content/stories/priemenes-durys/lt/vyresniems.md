@@ -126,22 +126,10 @@ Gruodį pro tarpą ėmė pustyti sniegas. Jis gulė ant molinio slenksčio, per 
 
 ## Pokalbiui
 
-### Apie ką ši pasaka
+Kartais taip ilgai laukiam to, kas nebegrįš, kad užsisklendžiam net nuo tų, kurie dar beldžiasi. Paprasčiau sumeluoti sau, nei pripažinti skaudžią tiesą. Ir tėvai, ir vaikai vieni kitiems kartoja „viskas gerai, nevažiuok“, kol kelias tarp jų ima želti žole.
 
-Iš pirmo žvilgsnio tai istorija apie seną namą, kuris neįsileidžia kregždės. Tačiau iš tiesų ji apie laukimą, susvetimėjimą ir praeities ilgesį. Namas laukia šeimininko, kuris nebegrįš, ir tam, kad lauktų toliau, užsidaro: saugo kvapą, tvarką, viską taip, kaip buvo. Iš pradžių tai padeda išlaikyti viltį. Paskui ima jį pūdyti iš vidaus.
+### Klausimai sau
 
-Tai ir pasaka apie Lietuvos vienkiemius, kurių senoliai lieka vieni, o vaikai išvažiuoja į miestus ir užsienį. Apie tėvus, kurie sako „viskas gerai, nevažiuok“, ir apie vaikus, kurie atvažiuoja, pastovi prie vartelių ir neužeina. Namas įtiki, kad šeimininkas „išvažiavo“, nes taip lengviau. Durys, kurias jis galiausiai praveria, nereiškia, kad jis pamiršo ar nustojo laukti. Jos reiškia, kad jis pagaliau leidžia gyvenimui tekėti toliau.
-
-### Kaip kalbėtis
-
-Pasakos temos: beviltiškas laukimas to, kas jau nebegrįš, susvetimėjimas, netektis ir nenoras paleisti, net kai nebėra vilties.
-
-Namas pasako sau „išvažiavo“, nes tiesa per sunki, ir šitas mažas melas leidžia jam toliau stovėti. Kaina yra užvertos durys, pelėsis ir tyla. Sūnus atvažiuoja, bet stovi už vartelių, o namas žiūri pro jį į kelią, laukdamas to, kurio nebebus. Abu išsiilgę, bet nė vienas neužeina pas kitą. Šeimininko telefono pokalbiai („viskas gerai, nevažiuok“) yra tos pačios užsklęstos durys, tik žmogaus lūpose.
-
-Pabaigoje durys prasiveria, bet sniegas ant slenksčio taip ir lieka nepaliestas. Novelė nesako, ar tai susitaikymas, pasidavimas, ar tik kitas laukimo būdas. Šiuos klausimus galima užduoti ir sau, ir paaugliui.
-
-### Pamąstymui
-
-- Kokią skaudžią tiesą esu pakeitęs „lengvesniu“ žodžiu?
-- Ar yra kas nors, kas laukia manęs, o aš vis atidedu kelionę?
-- Ką saugau užvėręs duris ir kas dėl to negali įeiti į mano gyvenimą?
+- Kokią skaudžią tiesą esu pakeitęs lengvesniu žodžiu?
+- Galbūt kažkas manęs laukia, o aš vis atidėlioju susitikimą?
+- Kam laikau duris užvertas, nes, atrodo, vis dar saugau tai, kas buvo?
