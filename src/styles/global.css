@@ -2,22 +2,22 @@
 @import '@fontsource-variable/literata';
 @import '@fontsource-variable/literata/wght-italic.css';
 
-/* Spalvos: spalvoti pieštukai ir guašas. Diena – popierius ir grafitas, naktis – atvirkščiai. */
+/* Spalvos: šiltas popierius ir grafitas kaip iliustracijose, vienas raudonas akcentas. Naktis – šilta anglis. */
 :root {
   --paper: #f7f3e8; /* šiltas popierius, toks pat kaip naujų iliustracijų fonas */
-  --ink: #2d3142;
-  --ink-2: #5a5f70;
-  --soft: #ebe7dd;
-  --surface: #ffffff;
-  --accent: #c8432c; /* aguona, patamsinta: baltas tekstas ant jos skaitosi gerai */
+  --ink: #2f2b25;
+  --ink-2: #625d54;
+  --soft: #ebe6da;
+  --surface: #fbf8f1;
+  --accent: #b23a2e; /* aguona, patamsinta: baltas tekstas ant jos skaitosi gerai */
   --on-accent: #ffffff;
   --butter: #f3d58a;
   --sage: #8fa58c;
-  --line: rgba(45, 49, 66, 0.14);
-  --line-strong: rgba(45, 49, 66, 0.4);
-  --band: #2d3142;
-  --band-text: #ece6d8;
-  --band-soft: #c9cbd4;
+  --line: rgba(47, 43, 37, 0.14);
+  --line-strong: rgba(47, 43, 37, 0.4);
+  --band: #2f2b25;
+  --band-text: #efe9dc;
+  --band-soft: #cfc8ba;
   --select: #ded9ce; /* pažymėto teksto fonas, grafito šešėlis */
   --talk: #ece7dc; /* šilta šviesiai pilka, kaip grafito šešėlis ant popieriaus */
 
@@ -32,21 +32,21 @@
 }
 
 [data-theme='night'] {
-  --paper: #1c1f2b;
+  --paper: #1d1b18;
   --ink: #ece6d8;
-  --ink-2: #b9b6ad;
-  --soft: #262a39;
-  --surface: #262a39;
-  --accent: #ef7a62;
-  --on-accent: #1c1f2b;
+  --ink-2: #b9b2a4;
+  --soft: #29261f;
+  --surface: #29261f;
+  --accent: #e07a64;
+  --on-accent: #1d1b18;
   --sage: #9db89a;
   --line: rgba(236, 230, 216, 0.16);
   --line-strong: rgba(236, 230, 216, 0.4);
-  --band: #151821;
+  --band: #141210;
   --band-text: #ece6d8;
-  --band-soft: #b9b6ad;
-  --select: #3d404d;
-  --talk: #262833;
+  --band-soft: #b9b2a4;
+  --select: #3f3b33;
+  --talk: #27241f;
 
   color-scheme: dark;
 }

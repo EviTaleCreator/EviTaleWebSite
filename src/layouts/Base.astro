@@ -24,7 +24,7 @@ const canonical = site ? new URL(Astro.url.pathname, site).href : undefined;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
-    <meta name="theme-color" content="#f7f5f0" id="theme-color" />
+    <meta name="theme-color" content="#f7f3e8" id="theme-color" />
     <script is:inline>
       // Prieš piešiant puslapį: režimas ir raidžių dydis. Čia tik skaitoma, įrašoma tik paspaudus mygtuką.
       (function () {
@@ -36,7 +36,7 @@ const canonical = site ? new URL(Astro.url.pathname, site).href : undefined;
             theme = h >= 20 || h < 7 ? 'night' : 'day';
           }
           d.dataset.theme = theme;
-          document.getElementById('theme-color').content = theme === 'night' ? '#1c1f2b' : '#f7f5f0';
+          document.getElementById('theme-color').content = theme === 'night' ? '#1d1b18' : '#f7f3e8';
           var scale = parseFloat(localStorage.getItem('evitale-text') || '');
           if (scale >= 0.8 && scale <= 1.6) d.style.setProperty('--read-scale', String(scale));
           // Senas skaitymo pasirinkimas nebereikalingas.
@@ -109,7 +109,7 @@ const canonical = site ? new URL(Astro.url.pathname, site).href : undefined;
 
   function applyTheme(theme: 'night' | 'day') {
     root.dataset.theme = theme;
-    if (meta) meta.content = theme === 'night' ? '#1c1f2b' : '#f7f5f0';
+    if (meta) meta.content = theme === 'night' ? '#1d1b18' : '#f7f3e8';
     if (toggle) toggle.setAttribute('aria-label', (theme === 'night' ? toggle.dataset.labelDay : toggle.dataset.labelNight) ?? '');
   }
 
