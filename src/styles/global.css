@@ -18,7 +18,7 @@
   --band: #2d3142;
   --band-text: #ece6d8;
   --band-soft: #c9cbd4;
-  --talk: #eef1ea;
+  --talk: #ece7dc; /* šilta šviesiai pilka, kaip grafito šešėlis ant popieriaus */
 
   --font-ui: 'Bricolage Grotesque Variable', system-ui, sans-serif;
   --font-read: 'Literata Variable', Georgia, serif;
@@ -44,7 +44,7 @@
   --band: #151821;
   --band-text: #ece6d8;
   --band-soft: #b9b6ad;
-  --talk: #232a2b;
+  --talk: #262833;
 
   color-scheme: dark;
 }
