@@ -4,7 +4,7 @@
 
 /* Spalvos: spalvoti pieštukai ir guašas. Diena – popierius ir grafitas, naktis – atvirkščiai. */
 :root {
-  --paper: #f7f5f0;
+  --paper: #f7f3e8; /* šiltas popierius, toks pat kaip naujų iliustracijų fonas */
   --ink: #2d3142;
   --ink-2: #5a5f70;
   --soft: #ebe7dd;
