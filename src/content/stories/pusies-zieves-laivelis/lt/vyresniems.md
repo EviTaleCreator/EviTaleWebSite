@@ -8,13 +8,9 @@ Kol vieną popietę prie lieptelio sustojo du keliautojai. Jie nusiplovė rankas
 
 Jie nuėjo ir po valandos tikriausiai nebeprisiminė nei to, ką sakė, nei upės, kurioje plovėsi rankas. O Alanta prisiminė.
 
-![Du keliautojai prie lieptelio: vienas plauna rankas upėje, kitas susižavėjęs rodo už kalvos, kur šniokščia Žvelsa, o į ramią upę po jais nė vienas nežiūri](../img/scene-07.jpg)
-
 Pirmą kartą ji pažiūrėjo į save svetimomis akimis. Maurai, lėtai linguojantys kaip pavargusios rankos. Karosai, snaudžiantys dumble. Vingis, kuris niekur neskuba. Viskas, kas vakar buvo jos, šiandien atrodė kaip trūkumų sąrašas.
 
 Nuo tos dienos Žvelsos ūžesys, anksčiau buvęs tik kaimynės balsas, virto priekaištu. Kaskart, kai vėjas jį atnešdavo, Alantai sugeldavo šonus. Ji pyko ant savo posūkių, ant gluosnio šaknų, kurios, rodos, tyčia kabinosi į srovę ir stabdė. Kartą ji visa jėga bloškėsi į vienintelį pakrantės akmenį, tikėdamasi bent vieno balto purslo, ir pakėlė tik kelis drumzlinus lašus. Tai buvo dar blogiau nei nieko. O rudenį, kai berniukas paleido nuo lieptelio laivelį, ji nė nepažvelgė į jį. Stumtelėjo piktai, kaip stumiama tai, kas trukdo, ir laivelis įstrigo nendrėse. Berniukas ilgai stovėjo ant lieptelio. Paskui nuėjo.
-
-![Rudenį berniukas vienas stovi ant lieptelio po pageltusiu gluosniu ir liūdnai žiūri į savo laivelį, įstrigusį nendrėse](../img/scene-05.jpg)
 
 Prieš pat ilgąją kilpą per pievą ėjo senas sausas griovys. Alanta jį žinojo visą gyvenimą ir niekada apie jį negalvojo. Dabar galvojo kasdien. Griovys kirto šlaitą tiesiai, be jokių vingių, ir žemiau vėl susitikdavo su jos vaga. Trumpesnis kelias. Statesnis. Toks, kokiu tekėtų Žvelsa.
 
@@ -29,8 +25,6 @@ Praėjo kelios savaitės. Vieną rytą prie naujojo molėto kranto nedrąsiai pr
 Ji švelniai pagavo laivelį. Leido jam apsisukti mažame sūkuryje, kad mergaitė nusijuoktų, ir nešė jį lėtai, pakrante, taikydamasi prie pėdų, bėgančių per žolę. Juokas skambėjo skardžiai, lyg varpelis. Ir Alanta pajuto tai, ko nebuvo jautusi nuo tos popietės prie lieptelio: kad ji kažkam reikalinga tokia, kokia yra.
 
 Tik aukščiau slėnyje, ten, kur anksčiau vinguriavo senoji kilpa, dabar telkšojo kelios džiūstančios balutės. Senasis lieptelis po gluosniu stovėjo tylus ir sausas, pakibęs virš dugno, kuris pamažu želia žolėmis. Kai kurie keliai, kartą išgraužti, atgal nebeužželia. O kai kurie užželia visam laikui.
-
-![Senasis lieptelis po gluosniu stovi virš išdžiūvusios upės vagos, kurioje liko tik kelios balutės ir pradeda želti žolė](../img/scene-06.jpg)
 
 ## Pokalbiui
 
