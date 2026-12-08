@@ -132,22 +132,10 @@ Pienė atsisuko į ją, kiek pienė gali atsisukti, visa geltona prieš saulę.
 
 ## Pokalbiui
 
-### Apie ką ši pasaka
+Vaikai visą gyvenimą bėga nuo to, kad nebūtų kaip jų tėvai, o vis tiek „pražysta tokiu pat geltonu žiedu“. Tėvai irgi kadaise norėjo „skristi toli“, tik niekam to nepasakoja. Kartais artumas prasideda nuo vieno prisipažinimo, kurį per ilgai laikėm savyje.
 
-Pienė saugo savo sėklytes, kol jos užauga, ir sunkiai jas paleidžia. Pūkė veržiasi kuo toliau ir nori būti kitokia, geresnė, „ne kaip mama“. Bet vėjas ją nuneša visai netoli, ir pavasarį ji pražysta tokiu pat geltonu žiedu kaip mama. Tai pasaka apie tai, kad obuolys nuo obels netoli rieda, kad ir kaip norėtume kitaip. Apie mamą, kuri myli ir saugo, bet turi paleisti. Ir apie vaiką, kuris auga, stiprėja ir pamažu tampa panašus į savo tėvus, nors to nenori ir nepripažįsta.
+### Klausimai sau
 
-Temos: auginimas ir paleidimas, noras būti kitokiam, panašumas į tėvus, kartų ratas.
-
-### Kaip kalbėtis
-
-Pienė laiko galvą užvertą, kiek tik gali, bet paleidimas nėra jos sprendimas: vieną rytą galva atsiveria pati, nes atėjo laikas. Kai mergaitės kvėpavimas Pūkės nepaima, pienei gėda, kad ji džiaugiasi. Naktį ji negali Pūkės sušildyti, gali tik būti šalia. Daug tėvų atpažins šį jausmą: vaikas auga, ir vis mažiau tavo rankose, o meilė lieka tokia pati, tik nebeturi kur dėtis.
-
-Pūkė iš visų jėgų stengiasi būti kitokia. Ji augina lapus siauresnius ir aukštesnius, bet jie išauga dantyti, kaip mamos. Ji nenori užsiverti vakare, bet užsiveria tą pačią akimirką kaip mama. Taip dažnai būna ir su mumis: tėvų žodžiai, įpročiai, net balso tonas išnyra tada, kai mažiausiai to tikimės, ir dažniausiai tada, kai labiausiai žadėjome būti kitokie.
-
-Didžiausia pasakos paslaptis yra ta, kad pienė irgi kadaise norėjo į dvaro parką ir nusileido penki žingsniai nuo savo mamos, bet niekada to nepasakojo. Jos „Aš irgi“ pabaigoje yra pirmas prisipažinimas. Tėvai retai pasakoja vaikams apie savo neišsipildžiusias svajones, nors gal būtent tai padėtų vaikui nesijausti vienam. Ar ta pabaiga yra susitaikymas, ar artumas, ar abu kartu, pasaka neatsako.
-
-### Pamąstymui
-
-- Kokius savo tėvų žodžius ar įpročius pastebiu savyje, nors žadėjau niekada jų nekartoti?
-- Ko, greičiausiai, nepasakosiu savo vaikui? Apie kokias vietas, kur pats noriu (norėjau) „nuskristi“, nutylėsiu?
-- Kada paskutinį kartą slapta apsidžiaugiau, kad vaikas dar liko šalia? Ir ką tas džiaugsmas sako apie mane?
+- Kokius savo tėvų žodžius ar įpročius pastebiu savyje, nors žadėjau jų niekada nekartoti?
+- Apie kokią savo neišsipildžiusią svajonę niekada nepasakojau artimiems?
+- Kada paskutinį kartą slapta apsidžiaugiau, kad kažkas brangus dar liko šalia?
