@@ -4,38 +4,25 @@ Virtualios rašytojos Evi pasakų svetainė. Astro statinė svetainė, talpinama
 
 Pasaka: `/istorija/<adresas>/`.
 
-## Trys skaitymai
+## Pasakos
 
-Kiekviena pasaka gali turėti iki trijų skaitymų:
-
-| Failas | Skaitymas |
-| --- | --- |
-| `mazyliams.md` | Mažyliams (iki 5 m.) |
-| `vaikams.md` | Vaikams (5–9 m.) |
-| `vyresniems.md` | Vyresniems (suaugusiems, ilgesnė pasaka ar novelė) |
-
-Nebūtina turėti visų. Svetainė pati rodo tik tuos skaitymus, kurių failai yra.
+Kiekviena pasaka turi vieną versiją suaugusiems (`lt/vyresniems.md`) ir vieną iliustraciją: viršelį `cover.jpg`. Vidinių iliustracijų nėra.
 
 ## Kaip įkelti naują pasaką
 
-Viskas vienoje vietoje: `src/content/stories/<pasakos-adresas>/`. Adresas rašomas mažosiomis raidėmis be lietuviškų raidžių ir tarpų, pvz. `raudona-gija`, `mazasis-ruduo`.
+Viskas vienoje vietoje: `src/content/stories/<pasakos-adresas>/`. Adresas rašomas mažosiomis raidėmis be lietuviškų raidžių ir tarpų, pvz. `raudona-gija`.
 
 ```
 src/content/stories/raudona-gija/
   story.yaml        pavadinimas, data, trumpas aprašymas, viršelis
-  cover.jpg         pagrindinė iliustracija
-  img/              papildomos iliustracijos (bendros visiems skaitymams)
+  cover.jpg         viršelis (pieštuku pieštas, šilto popieriaus fonas #f7f3e8)
   lt/
-    mazyliams.md
-    vaikams.md
-    vyresniems.md
+    vyresniems.md   pasakos tekstas ir pamąstymai
 ```
 
 Per GitHub svetainę: atsidaryk `src/content/stories`, spausk **Add file → Upload files** ir įmesk visą pasakos aplanką. Po kelių minučių Vercel atnaujins svetainę.
 
-Lengviausia nukopijuoti `raudona-gija` aplanką ir pakeisti tekstus.
-
-Iliustracijų taisyklės, promptas ir veikėjų aprašymai: [docs/iliustracijos.md](docs/iliustracijos.md).
+Iliustracijų stilius ir promptas aprašyti Claude projekto dokumente „Pasaku rasymo gidas“.
 
 ### story.yaml
 
@@ -46,48 +33,32 @@ title:
 excerpt:
   lt: Trumpas aprašymas lentynai.
 cover: ./cover.jpg
-sadEnding: [vyresniems]   # neprivaloma: skaitymai su liūdnoka pabaiga
 coverAlt:
   lt: Ką vaizduoja iliustracija (neregintiems skaitytojams)
 ```
 
-Jei pasaka dar neturi savo iliustracijos, tiesiog nerašyk `cover:` ir `coverAlt:` eilučių. Tada lentynoje ir pasakoje bus rodomas laikinas viršelis `src/assets/cover-placeholder.jpg`.
+Aprašymuose nerašyk dvitaškio be kabučių: jis sugadina failą ir svetainė nesusideda.
 
-### Tekstas su iliustracijomis
+Jei pasaka dar neturi savo iliustracijos, tiesiog nerašyk `cover:` ir `coverAlt:` eilučių. Tada lentynoje ir pasakoje bus rodomas bendras viršelis `src/assets/cover-placeholder.jpg`.
 
-Pastraipos atskiriamos tuščia eilute. Iliustracija įterpiama taip:
+### Tekstas
 
-```md
-Čir-vir-vir! Ant šakos tupi mažas paukštelis.
+Pastraipos atskiriamos tuščia eilute, scenų skirtukas `* * *`. Pirmoji pastraipa rodoma pradiniame puslapyje, kai pasaka yra naujausia, todėl ji turėtų būti 2–3 sakinių. Skaitymo trukmė apskaičiuojama automatiškai.
 
-![Paukštelis ant šakos](../img/scene-01.jpg)
+### Pamąstymai
 
-Krūme sužibo minkštas raudonas siūlas.
-```
-
-Paveikslėliai laikomi pasakos aplanke `img/`, todėl kelias prasideda `../img/`. Jie automatiškai paverčiami lengvesniu formatu, bet kelk iki 1600 px pločio.
-
-Pirmoji pastraipa (ne paveikslėlis) rodoma pradiniame puslapyje, kai pasaka yra naujausia. Skaitymo trukmė apskaičiuojama automatiškai.
-
-### Pokalbiui
-
-Kiekvieno skaitymo failo gale gali būti skiltis tėvams. Viskas, kas po antrašte `## Pokalbiui`, svetainėje tampa suskleista kortele pasakos pabaigoje:
+Viskas, kas pasakos faile po antrašte `## Pokalbiui`, svetainėje tampa suskleista kortele „Pamąstymai“ pasakos pabaigoje:
 
 ```md
 ## Pokalbiui
 
-### Apie ką ši pasaka
+Trumpas 2–4 sakinių tekstas apie žmones ir gyvenimą, ne apie veikėjus.
 
-Trumpai apie pasakos prasmę.
+### Klausimai sau
 
-### Kaip kalbėtis
-
-Tema ir pastabos šio amžiaus vaikui.
-
-### Klausimai
-
-- Pirmas klausimas?
+- Pirmas klausimas pirmuoju asmeniu?
 - Antras klausimas?
+- Trečias klausimas?
 ```
 
 Klausimai sąraše automatiškai tampa atskiromis kortelėmis.
