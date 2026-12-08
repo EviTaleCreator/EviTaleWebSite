@@ -30,22 +30,10 @@ O apačioje vėtra pamažu rimo. Gudobelės krūme kabojo apvirtęs, nuo vandens
 
 ## Pokalbiui
 
-### Apie ką ši pasaka
+Kartais kažkas mus taip sušildo, kad prisirišam ir bijom paleisti net tada, kai tai nebeteikia nei džiaugsmo, nei naudos. Darbas, santykiai, įprastas kampas. Dažnai tai tik saugumo iliuzija, kuri neleidžia mums keistis. Dėl jos atsisakom upelio su draugais, nesiryžtam pakilti ir skristi ten, kur galėtų būti geriau. Pameluojam kitiems, kad mums gerai, o paskui ir sau. Kol vieną dieną nebeaišku, ar mes laikomės siūlo, ar siūlas laiko mus.
 
-Paukštelis randa siūlą ir nenori jo palikti. Po šiuo paviršiumi slypi pasakojimas apie tai, kaip daiktas pradeda atstoti saugumą. Iš pradžių siūlas Čiūtai tikrai padeda: nurimsta virpulys, vakarai nebebaisūs. Bėda prasideda tada, kai saugoti siūlą tampa svarbiau nei gyventi. Čiūta atsisako upelio, pameluoja draugei, nebeskrenda net iki pušies. Siūlas jau nebešildo, bet paleisti jį baisiau nei šalti.
+### Klausimai sau
 
-Pasaka padeda pakalbėti apie prisirišimą prie daiktų, baimę prarasti, nesugebėjimą paleisti ir apie tai, kad šildo artimi, ne daiktai.
-
-### Kaip kalbėtis
-
-Tai pasaka apie tai, kaip saugumas virsta kalėjimu. Psichologijoje vaikystės mylimas daiktas vadinamas pereinamuoju objektu: jis padeda nusiraminti, kol vaikas išmoksta nusiraminti pats. Čiūtos siūlas iš pradžių kaip tik toks. Problema ne pats siūlas. Problema ta, kad Čiūta nustoja augti toliau už jo: nebeskraido, meluoja, lieka vienas.
-
-Tai atpažįsta ir suaugusieji. Darbas, kuris seniai nebetinka, bet atrodo saugus. Santykiai, kuriuose liekama iš baimės likti vienam. Daiktai, kuriuos saugom labiau, nei jais naudojamės. Čia veikia ir paprastas mechanizmas: prarasti mums skauda labiau, nei laimėti džiugina, todėl laikomės net to, kas jau nebešildo.
-
-Ir paskutinis vaizdas: siūlas vis dar įsitempęs, tarsi apačioje kažką laikytų. Mes laikom daiktus, o kartais jie laiko mus.
-
-### Pamąstymui
-
-- Kas mano gyvenime yra raudonas siūlas: kas kadaise šildė, bet dabar labiau laiko nei šildo?
-- Kokius „upelius“ praleidau, saugodamas tai, ką jau turiu?
-- Čiūta pirmiausia pameluoja draugei, o paskui sau. Kokį melą sau kartoju, kad nereikėtų nieko paleisti?
+- Kas kadaise mane šildė, o dabar tiesiog laikausi to įsikibus?
+- Kokius „upelius“ praleidau, nes saugojau tai, ką jau turiu?
+- Kokį melą sau kartoju, kad nereikėtų nieko paleisti?
