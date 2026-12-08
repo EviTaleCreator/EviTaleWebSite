@@ -122,8 +122,6 @@ Durų namas nebeuždarė. Gal todėl, kad pavasarį kregždės grįš. Gal todė
 
 Gruodį pro tarpą ėmė pustyti sniegas. Jis gulė ant molinio slenksčio, per šimtą metų išminto ir įdubusio viduryje, lygiu baltu sluoksniu, ir niekas jo nesujaukė iki pat pavasario.
 
-![Pusiau sugriuvęs senas namas su surūdijusia spyna, kreivais varteliais ir įgriuvusiu stogu, apaugęs krūmais ir žolėmis](../img/scene-12.jpg)
-
 ## Pokalbiui
 
 Kartais taip ilgai laukiam to, kas nebegrįš, kad užsisklendžiam net nuo tų, kurie dar beldžiasi. Paprasčiau sumeluoti sau, nei pripažinti skaudžią tiesą. Ir tėvai, ir vaikai vieni kitiems kartoja „viskas gerai, nevažiuok“, kol kelias tarp jų ima želti žole.
