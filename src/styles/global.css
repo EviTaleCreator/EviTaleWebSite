@@ -137,16 +137,16 @@ h2 { font-size: clamp(32px, 3.6vw, 52px); line-height: 1; }
 .about { padding: 96px 0; }
 .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px 96px; }
 .about p { font-family: var(--font-read); font-size: 19px; line-height: 1.65; color: var(--ink-2); max-width: 32em; margin-top: 20px; }
-.contact { background: var(--butter); color: #2d3142; padding: clamp(28px, 4vw, 48px); border-radius: 4px; scroll-margin-top: 24px; }
-.about .contact p { color: #2d3142; }
+.contact { background: var(--talk); border-left: 4px solid var(--accent); color: var(--ink); padding: clamp(28px, 4vw, 48px); border-radius: 4px; scroll-margin-top: 24px; }
+.about .contact p { color: var(--ink); }
 .mail-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 26px; }
-.mail { font-family: var(--font-read); font-size: clamp(20px, 2vw, 28px); color: #2d3142; text-decoration-thickness: 2px; overflow-wrap: anywhere; }
-.copy-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 999px; background: transparent; color: #2d3142; cursor: pointer; }
-.copy-btn:hover { background: rgba(45, 49, 66, 0.1); }
-.copy-btn:focus-visible { outline-color: #2d3142; }
+.mail { font-family: var(--font-read); font-size: clamp(20px, 2vw, 28px); text-decoration-thickness: 2px; overflow-wrap: anywhere; color: var(--ink); text-decoration-color: var(--accent); }
+.copy-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; }
+.copy-btn:hover { background: var(--line); }
+.copy-btn:focus-visible { outline-color: var(--ink); }
 .copy-btn .icon-done, .copy-btn.done .icon-copy { display: none; }
 .copy-btn.done .icon-done { display: block; }
-.about .contact .copy-hint { font-family: var(--font-ui); font-size: 13px; line-height: 1.4; margin-top: 10px; color: #4a4e5e; }
+.about .contact .copy-hint { font-family: var(--font-ui); font-size: 13px; line-height: 1.4; margin-top: 10px; color: var(--ink-2); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 /* ---------- Apačia ---------- */
