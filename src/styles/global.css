@@ -136,10 +136,10 @@ h2 { font-size: clamp(32px, 3.6vw, 52px); line-height: 1; }
 
 
 /* ---------- Apie ir kontaktai ---------- */
-.about { padding: 96px 0; }
+.about { padding: 96px 0; background: var(--talk); }
 .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px 96px; }
 .about p { font-family: var(--font-read); font-size: 19px; line-height: 1.65; color: var(--ink-2); max-width: 32em; margin-top: 20px; }
-.contact { background: var(--talk); border-left: 4px solid var(--accent); color: var(--ink); padding: clamp(28px, 4vw, 48px); border-radius: 4px; scroll-margin-top: 24px; }
+.contact { background: var(--paper); border-left: 4px solid var(--accent); color: var(--ink); padding: clamp(28px, 4vw, 48px); border-radius: 4px; scroll-margin-top: 24px; }
 .about .contact p { color: var(--ink); }
 .mail-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 26px; }
 .mail { font-family: var(--font-read); font-size: clamp(20px, 2vw, 28px); text-decoration-thickness: 2px; overflow-wrap: anywhere; color: var(--ink); text-decoration-color: var(--accent); }
