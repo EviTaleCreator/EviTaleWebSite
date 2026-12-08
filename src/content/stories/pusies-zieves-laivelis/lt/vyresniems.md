@@ -34,22 +34,10 @@ Tik aukščiau slėnyje, ten, kur anksčiau vinguriavo senoji kilpa, dabar telk�
 
 ## Pokalbiui
 
-### Apie ką ši pasaka
+Kartais užtenka vieno atsitiktinio sakinio, net ne mums skirto, kad imtume savęs gėdytis. Ypač dabar, kai socialiniuose tinkluose, rodos, visi gyvena gražiau, turtingiau ir garsiau. Tai, kuo vakar patys sau patikom, šiandien ima atrodyti kaip trūkumų ir nesėkmių sąrašas. Bandom atrodyti gabesni, gražesni, greitesni, ir tik praradę tai, ką labai mylėjom, suprantam, kad būtent mūsų lėtume ir buvo gyvenimo džiaugsmas ir prasmė.
 
-Upė buvo laiminga, kol neišgirdo, kad kita upė įdomesnė. Tai pasaka apie lyginimąsi su kitais ir apie tai, kaip vienas atsitiktinis sakinys, net ne tau skirtas, gali pakeisti tai, kaip save matai. Alanta bando tapti Žvelsa ir trumpam tampa, bet praranda tai, kas jos gyvenimui teikė prasmę: lieptelį, vaikus, laivelius. Jos lėtumas buvo rūpestis kitais, tik ji to nematė, kol jo neprarado.
+### Klausimai sau
 
-Antras sluoksnis yra apie sprendimus, kurių nebeatšauksi. Senoji kilpa išdžiūsta. Bet pabaiga nėra beviltiška: Alanta randa, kaip būti savimi naujoje vietoje.
-
-### Kaip kalbėtis
-
-Alantos bėda prasideda ne nuo Žvelsos. Žvelsa visada buvo šalia, ir jos sugyveno draugiškai. Bėda prasideda nuo trumpo svetimų žmonių sakinio, kuris net nebuvo jai skirtas. Taip veikia lyginimasis: kito sėkmė nieko iš mūsų neatima, bet staiga ima atrodyti, kad atima. Ypač kai lyginamės ne su žmogumi, o su jo vaizdu iš šalies, su ūžesiu už kalvos.
-
-Kitas sluoksnis yra apie tai, kas laikoma vertinga. Alantos lėtumas buvo jos rūpestis: ji laukdavo vaikų, saugojo laivelius. Bet rūpestis tylus, už kalvos jo negirdėti. Tai gerai pažįsta tėvai, mokytojai, slaugytojai, visi, kurių darbas pastebimas tik tada, kai jo nebėra.
-
-Ir pabaiga. Alanta negrįžta ten, kur buvo. Kilpa išdžiūsta, lieptelis lieka sausas. Pasaka nežada, kad viską galima pataisyti. Ji sako, kad net po neatšaukiamo sprendimo galima vėl rinktis, kuo būti.
-
-### Pamąstymui
-
-- Kas yra mano Žvelsa? Su kuo lyginuosi, ir ar iš tikrųjų pažįstu tą žmogų, ar girdžiu tik jo ūžesį?
-- Kurią savo „lėtą“ savybę laikau trūkumu, nors kitiems ji yra rūpestis?
-- Ar mano gyvenime yra išdžiūvusi kilpa? Ką galiu daryti dabar, naujoje vietoje?
+- Su kuo lyginuosi, nors pažįstu tik jo „ūžesį už kalvos“?
+- Kurią savo savybę laikau trūkumu, nors kitiems ji svarbi?
+- Ką praradau, kai bandžiau būti kaip kiti?
