@@ -8,8 +8,7 @@ title:
 excerpt:
   lt: Apie jauną antį, pirmąjį kūdros ledą ir vieną klausimą, kuris skauda labiau už sužeistą koją.
 
-# Viršelio dar nėra: kol nėra cover.jpg, svetainė rodo bendrą viršelį.
-# Kai bus iliustracija, įdėk cover.jpg šalia šio failo ir atkomentuok dvi eilutes žemiau.
-# cover: ./cover.jpg
-# coverAlt:
-#   lt: 
+# Pagrindinė iliustracija, šalia šio failo.
+cover: ./cover.jpg
+coverAlt:
+  lt: Pieštuku piešta tyli kūdra vėlyvą rudenį prie seno malūno akmeninių griuvėsių ir slenksčio, aplink seni gluosniai ir švendrai, ant tamsaus lygaus vandens viena plūduriuoja jauna antis, o pakrantėje raudonos putino uogos
