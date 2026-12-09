@@ -91,3 +91,14 @@ Kitą vakarą motina vėl atplaukė.
 – Kaip koja? – paklausė ji. Ir, nepalaukusi atsakymo: – Ar aš tau nesakiau, kad su tokiais sparnais...
 
 Švendrė neatsakė. Ji valgė Taškės atneštas sraiges.
+
+## Pokalbiui
+
+Kai nutinka nelaimė, kurios niekas negalėjo numatyti, nes „ledas atrodė kaip vanduo“, aplinkiniai dažnai pasidalija į dvi puses. Vieni pirmiausia ieško kaltų, kiti tiesiog padeda. „Ar aš tau nesakiau?“ turbūt yra girdėjęs kiekvienas. Tie žodžiai nieko nepataiso, tik patarėją pakelia, o tą, kuriam skauda, paverčia kaltu, kvailu, net našta. Deja, dažnai juos ištaria artimiausi. O pagalba kartais ateina iš ten, iš kur nelaukei: tyliai ir be klausimų.
+
+### Klausimai sau
+
+- Kada paskutinį kartą atsiprašiau, nors nieko blogo nepadariau?
+- Kieno „ar aš tau nesakiau“ vis dar skamba mintyse ir kam tuos žodžius kartoju aš?
+- Kodėl tą pačią klaidą kitiems atleidžiu lengviau nei sau ar artimiausiems?
+- Kas man kada nors padėjo tyliai, be jokių klausimų, ir ar bent padėkojau?
