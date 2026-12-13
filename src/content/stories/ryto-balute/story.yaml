@@ -8,7 +8,7 @@ title:
 excerpt:
   lt: Apie balutę prie sodybos vartų, kuri kas naktį užšąla iš naujo, nors žino, kas bus ryte.
 
-# Viršelio dar nėra: kol nėra cover.jpg, svetainė rodo bendrą viršelį.
-# cover: ./cover.jpg
-# coverAlt:
-#   lt: 
+# Pagrindinė iliustracija, šalia šio failo.
+cover: ./cover.jpg
+coverAlt:
+  lt: Pieštuku piešta ilga balutė traktoriaus vėžėje prie sodybos vartų, apsitraukusi plonu ledu su įšalusiu ąžuolo lapu, už tvoros senas medinis namas, ant vartų tupi varna, o toli per šerkšnotą lauką į autobusų stotelę bėga mergaitė raudona kepure
