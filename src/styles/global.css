@@ -2,24 +2,18 @@
 @import '@fontsource-variable/literata';
 @import '@fontsource-variable/literata/wght-italic.css';
 
-/* Spalvos: šiltas popierius ir grafitas kaip iliustracijose, vienas raudonas akcentas. Naktis – šilta anglis. */
+/* Spalvos: neutralus vėsokas popierius ir žalsvai pilkas tekstas kaip tapybiniuose viršeliuose, mėtinė migla paviršiams, vienas raudonas akcentas. Naktis – gili žalsvai šiferinė. */
 :root {
-  --paper: #f7f3e8; /* šiltas popierius, toks pat kaip naujų iliustracijų fonas */
-  --ink: #2f2b25;
-  --ink-2: #625d54;
-  --soft: #ebe6da;
-  --surface: #fbf8f1;
+  --paper: #f4f3ee; /* beveik baltas popierius be geltono atspalvio */
+  --ink: #2b2e29; /* tamsi žalsvai pilka, kaip šešėliai viršeliuose */
+  --ink-2: #5e645c;
+  --soft: #e8ebe5; /* viršelių vieta, kol jie kraunasi */
   --accent: #b23a2e; /* aguona, patamsinta: baltas tekstas ant jos skaitosi gerai */
   --on-accent: #ffffff;
-  --butter: #f3d58a;
-  --sage: #8fa58c;
-  --line: rgba(47, 43, 37, 0.14);
-  --line-strong: rgba(47, 43, 37, 0.4);
-  --band: #2f2b25;
-  --band-text: #efe9dc;
-  --band-soft: #cfc8ba;
-  --select: #ded9ce; /* pažymėto teksto fonas, grafito šešėlis */
-  --talk: #ece7dc; /* šilta šviesiai pilka, kaip grafito šešėlis ant popieriaus */
+  --line: rgba(43, 46, 41, 0.14);
+  --line-strong: rgba(43, 46, 41, 0.4);
+  --select: #d3e0db; /* pažymėto teksto fonas, mėtinė migla */
+  --talk: #e3ebe7; /* „Pamąstymų“ kortelė, mėtinė migla */
 
   --font-ui: 'Bricolage Grotesque Variable', system-ui, sans-serif;
   --font-read: 'Literata Variable', Georgia, serif;
@@ -32,21 +26,16 @@
 }
 
 [data-theme='night'] {
-  --paper: #1d1b18;
-  --ink: #ece6d8;
-  --ink-2: #b9b2a4;
-  --soft: #29261f;
-  --surface: #29261f;
-  --accent: #e07a64;
-  --on-accent: #1d1b18;
-  --sage: #9db89a;
-  --line: rgba(236, 230, 216, 0.16);
-  --line-strong: rgba(236, 230, 216, 0.4);
-  --band: #141210;
-  --band-text: #ece6d8;
-  --band-soft: #b9b2a4;
-  --select: #3f3b33;
-  --talk: #27241f;
+  --paper: #171a18;
+  --ink: #e6e9e2;
+  --ink-2: #a9b1a6;
+  --soft: #222723;
+  --accent: #d6705e;
+  --on-accent: #171a18;
+  --line: rgba(230, 233, 226, 0.16);
+  --line-strong: rgba(230, 233, 226, 0.4);
+  --select: #34403a;
+  --talk: #1f2622;
 
   color-scheme: dark;
 }
@@ -74,7 +63,8 @@ p { margin: 0; }
 ::selection { background: var(--select); color: var(--ink); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 [hidden] { display: none !important; }
-[data-theme='night'] img { filter: brightness(0.9); }
+[data-theme='night'] img { filter: brightness(0.9); transition: filter 0.4s var(--ease); }
+[data-theme='night'] .book:hover img, [data-theme='night'] .hero-art:hover img, [data-theme='night'] .story-cover img { filter: none; }
 
 .wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 var(--gutter); }
 .narrow { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 20px; }
