@@ -1,0 +1,14 @@
+# Pasakos informacija. Data rašoma metai-mėnuo-diena.
+# Lentynoje naujausia pasaka rodoma pirma.
+date: 2026-12-17
+
+title:
+  lt: Kūčių naktis
+
+excerpt:
+  lt: Apie seną arklį, kuris visą gyvenimą tylėjo per Kūčias, ir vieną žodį, kurio per ketverius metus niekas sodyboje neištarė.
+
+# Pagrindinė iliustracija, šalia šio failo.
+cover: ./cover.jpg
+coverAlt:
+  lt: Aliejumi tapyta žiemos naktis apsnigtoje sodyboje, pro tvarto durų viršutinę pusę žiūri senas rudas arklys su balta žvaigžde kaktoje, iš jo šnervių kyla garai, prie durų skląsčio pririštas raudonas siūlas, o toliau sniege matyti šulinys ir namas šviečiančiais langais
