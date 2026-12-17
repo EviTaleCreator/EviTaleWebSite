@@ -203,3 +203,13 @@ Bėris girdėjo, kaip telefonas nutilo. Ir girdėjo, pro užšalusį langą, pro
 – Tomai?
 
 Ant ėdžių krašto dar buvo likęs kalėdaičio trupinėlis. Bėris jį surinko lūpomis ir sukramtė.
+
+## Pokalbiui
+
+Per šventes prie stalo dažniausiai jaučiami tie, kurių nėra: išvažiavę, išėję, susipykę. Jų vardų kartais neištariam metų metus, nes tylėti atrodo saugiau, o paskambinti pirmam – lyg pralaimėti. Tik tas, kurio neminim, dažnai lygiai taip pat laukia mūsų pirmo žingsnio. Kartais užtenka vieno vardo, ištarto garsiai. Klausimas tik, kas jį ištars pirmas.
+
+### Klausimai sau
+
+- Apie ką vis dar galvoju, galbūt jau ne vienerius metus?
+- Su kuo laukiu susitaikymo, bet vis atidedu pirmą žingsnį?
+- Kokius sprendimus už artimus žmones priėmiau ar ketinu priimti jų pačių nė nepaklausus?
