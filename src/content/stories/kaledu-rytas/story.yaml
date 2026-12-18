@@ -1,0 +1,15 @@
+# Pasakos informacija. Data rašoma metai-mėnuo-diena.
+# Lentynoje naujausia pasaka rodoma pirma.
+# Data ateityje: pasaka pasirodys pati tą rytą (naktinis atnaujinimas).
+date: 2026-12-25
+
+title:
+  lt: Kalėdų rytas
+
+excerpt:
+  lt: Apie mažą reta puse eglutę, kuri per vienas Kalėdas pamatė, kiek iš tikrųjų kainuoja dovanos.
+
+# Pagrindinė iliustracija, šalia šio failo.
+cover: ./cover.jpg
+coverAlt:
+  lt: Aliejumi tapytas Kalėdų rytas kuklioje svetainėje, kampe stovi maža, kiek kreiva eglutė su keliais žaisliukais ir šviesų girlianda, ant apatinės šakos kabo raudonas siūlas, šalia tuščias medinis gitaros stovas, po eglute suglamžytas popierius ir kartoninė dėžutė, o ant sofos rankenos sulankstytas pilkas megztas megztinis
