@@ -2,7 +2,7 @@
 export const LANGS = ['lt'] as const;
 export type Lang = (typeof LANGS)[number];
 
-// Svetainėje liko vienas skaitymas: Vyresniems.
+// Svetainėje liko vienas skaitymas: ne vaikams (vidinis id vyresniems).
 export const LAYER_IDS = ['vyresniems'] as const;
 export type LayerId = (typeof LAYER_IDS)[number];
 
@@ -10,7 +10,7 @@ export const DEFAULT_LAYER: LayerId = 'vyresniems';
 
 export const LAYERS: Record<LayerId, { label: string; age: string; about: string; mood: string }> = {
   vyresniems: {
-    label: 'Vyresniems',
+    label: 'Ne vaikams',
     // Amžius sąmoningai nerašomas.
     age: '',
     about:
