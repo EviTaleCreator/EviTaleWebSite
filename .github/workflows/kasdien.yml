@@ -26,9 +26,10 @@ jobs:
         run: |
           hour=$(TZ=Europe/Vilnius date +%H)
           echo "Lietuvos laikas: $(TZ=Europe/Vilnius date '+%Y-%m-%d %H:%M')"
-          # Praleidžiamas tik paleidimas, kuris Lietuvoje dar prieš vidurnaktį (23 val.).
-          # GitHub kartais vėluoja, todėl tinka 00–02 val.; vasarą svetainė susidės du kartus, tai nekenkia.
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$hour" = "00" ] || [ "$hour" = "01" ] || [ "$hour" = "02" ]; then
+          # Praleidžiamas tik paleidimas, kuris Lietuvoje dar prieš vidurnaktį (21–23 val.).
+          # GitHub kartais vėluoja kelias valandas (pvz. Kalėdų naktį paleido tik 03 ir 04 val.),
+          # todėl tinka bet kuri valanda po vidurnakčio; svetainė kartais susidės du kartus, tai nekenkia.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$hour" != "21" ] && [ "$hour" != "22" ] && [ "$hour" != "23" ]; }; then
             echo "go=true" >> "$GITHUB_OUTPUT"
           else
             echo "Dar ne vidurnaktis Lietuvoje, praleidžiu."
